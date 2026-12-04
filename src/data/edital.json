@@ -1,0 +1,16 @@
+{
+  "subjects": [
+    { "id": "proc_civil", "name": "Direito Processual Civil", "block": "II", "color": "#7C5CFF", "topics": [] },
+    { "id": "proc_penal", "name": "Direito Processual Penal", "block": "II", "color": "#9B7BFF", "topics": [] },
+    { "id": "penal", "name": "Direito Penal", "block": "II", "color": "#B39CFF", "topics": [] },
+    { "id": "constitucional", "name": "Direito Constitucional", "block": "II", "color": "#6A4FE0", "topics": [] },
+    { "id": "administrativo", "name": "Direito Administrativo", "block": "II", "color": "#5A3FD0", "topics": [] },
+    { "id": "normas", "name": "Normas da Corregedoria e Legislação", "block": "II", "color": "#8E6CF0", "topics": [] },
+    { "id": "portugues", "name": "Língua Portuguesa", "block": "I", "color": "#FF7A59", "topics": [] },
+    { "id": "rl", "name": "Raciocínio Lógico", "block": "III", "color": "#3BA4FF", "topics": [] },
+    { "id": "matematica", "name": "Matemática", "block": "III", "color": "#00C2B8", "topics": [] },
+    { "id": "informatica", "name": "Informática", "block": "III", "color": "#F5C542", "topics": [] },
+    { "id": "atualidades", "name": "Atualidades", "block": "III", "color": "#E05BFF", "topics": [] },
+    { "id": "redacao", "name": "Redação", "block": "essay", "color": "#A3E635", "topics": [] }
+  ]
+}
